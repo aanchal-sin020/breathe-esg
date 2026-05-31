@@ -1,0 +1,6 @@
+trip_id,employee_id,travel_date,travel_type,origin,destination,distance_km,cabin_class,nights,transport_mode,cost_usd
+TRP-001,EMP-101,2024-01-10,flight,LHR,JFK,,economy,,air,850.00
+TRP-002,EMP-102,2024-01-12,flight,BOM,DXB,,business,,air,1200.00
+TRP-003,EMP-103,2024-01-15,hotel,,New York,,,3,hotel,450.00
+TRP-004,EMP-101,2024-01-18,ground,,London,85.5,,,,taxi,45.00
+TRP-005,EMP-104,2024-01-20,flight,SIN,SYD,,economy,,air,920.00
